@@ -1,0 +1,59 @@
+
+[
+  {
+    "username": "rahul",
+    "event_type": "Successful Login",
+    "source_ip": "192.168.1.10",
+    "status": "Success",
+    "description": "User logged in successfully"
+  },
+  {
+    "username": "rahul",
+    "event_type": "Failed Login",
+    "source_ip": "192.168.1.10",
+    "status": "Failed",
+    "description": "Incorrect password entered"
+  },
+  {
+    "username": "rahul",
+    "event_type": "Failed Login",
+    "source_ip": "192.168.1.10",
+    "status": "Failed",
+    "description": "Incorrect password entered"
+  },
+  {
+    "username": "rahul",
+    "event_type": "Failed Login",
+    "source_ip": "192.168.1.10",
+    "status": "Failed",
+    "description": "Repeated failed login attempt"
+  },
+  {
+    "username": "admin",
+    "event_type": "Privilege Escalation",
+    "source_ip": "203.0.113.50",
+    "status": "Suspicious",
+    "description": "Unexpected privilege escalation activity"
+  },
+  {
+    "username": "unknown",
+    "event_type": "Suspicious Login",
+    "source_ip": "198.51.100.25",
+    "status": "Suspicious",
+    "description": "Login attempt from an unfamiliar source"
+  },
+  {
+    "username": "amit",
+    "event_type": "Successful Login",
+    "source_ip": "192.168.1.15",
+    "status": "Success",
+    "description": "Normal user login"
+  },
+  {
+    "username": "admin",
+    "event_type": "Failed Login",
+    "source_ip": "203.0.113.50",
+    "status": "Failed",
+    "description": "Admin login attempt failed"
+  }
+]

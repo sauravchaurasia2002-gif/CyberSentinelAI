@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+streamlit
+requests
+plotly
+pwdlib[argon2]
+PyJWT
+email-validator
+
+openai
