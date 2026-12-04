@@ -17,6 +17,22 @@ CyberSentinel AI is a hybrid cybersecurity platform that combines rule-based thr
 - **REST API:** FastAPI backend with interactive API documentation.
 - **Docker Support:** Containerized backend and frontend services.
 
+
+## Application Screenshots
+
+### 1. Security Dashboard
+![CyberSentinel AI Dashboard](screenshots/01_dashboard.png)
+
+### 2. Security Event Management
+![Security Event Management](screenshots/02_security_events.png)
+
+### 3. Incident Management
+![Incident Management](screenshots/03_incidents.png)
+
+### 4. AI Security Assistant
+![AI Security Assistant](screenshots/04_ai_assistant.png)
+
+
 ## Technology Stack
 
 | Component | Technology |
