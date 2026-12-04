@@ -34,36 +34,63 @@ CyberSentinel AI is a hybrid cybersecurity platform that combines rule-based thr
 
 ## Architecture
 
-```text
-                 Security Team
-                       |
-                       v
-              Streamlit Frontend
-                       |
-                       v
-                 FastAPI Backend
-                       |
-          +------------+------------+
-          |            |            |
-          v            v            v
-       MySQL       Rule-Based      JWT & RBAC
-      Database     Detection
-                       |
-                       v
-                ML Detection API
-                  (Isolation Forest)
-                       |
-                       v
-                AI Security Assistant
-                       |
-                +------+------+
-                |             |
-                v             v
-             OpenAI        RAG API
-                             |
-                             v
-                          ChromaDB
+
+## System Architecture
+
+CyberSentinel AI follows a hybrid architecture combining traditional cybersecurity detection, machine learning, and Generative AI.
+
+```mermaid
+flowchart TD
+    A["Security Team"] --> B["Streamlit Frontend"]
+    B --> C["FastAPI Backend"]
+
+    C --> D["JWT Authentication & RBAC"]
+    C --> E[("MySQL Database")]
+    C --> F["Rule-Based Detection"]
+    C --> G["ML Detection API"]
+
+    G --> H["Isolation Forest Model"]
+
+    C --> I["AI Security Assistant"]
+
+    I --> J["OpenAI API"]
+    I --> K["RAG API"]
+
+    K --> L[("ChromaDB Vector Database")]
+
+    F --> M["Security Events & Incidents"]
+    G --> M
+    M --> E
+
+    I --> N["Threat Explanation & Investigation"]
+    N --> B
 ```
+
+### Architecture Components
+
+| Component | Responsibility |
+|---|---|
+| Streamlit | User interface and security dashboard |
+| FastAPI | Backend APIs and business logic |
+| MySQL | Stores users, security events, and incidents |
+| JWT & RBAC | Authentication and role-based authorization |
+| Rule Engine | Detects known suspicious activity |
+| Isolation Forest | Detects anomalous security events |
+| OpenAI | Generates security explanations |
+| ChromaDB | Stores and retrieves cybersecurity knowledge |
+| RAG API | Provides relevant knowledge to the AI assistant |
+
+```
+
+## Detection Workflow
+
+1. Security events enter the backend.
+2. Rule-based detection checks for known attack patterns.
+3. The ML service identifies anomalous activity.
+4. Detected threats can be recorded as incidents.
+5. Security analysts investigate incidents using the AI assistant.
+6. The assistant uses OpenAI and RAG knowledge to explain threats and recommend response steps.
+
 
 ## Project Structure
 
